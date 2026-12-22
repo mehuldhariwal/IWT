@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form | Chitkara University</title>
+<style>
+body { font-family: Arial; background-color: #fff5f5; }
+h1 { color: #b30000; text-align: center; }
+form { max-width: 750px; margin: auto; background: white; padding: 20px; border: 2px solid #b30000; }
+label { display: block; font-weight: bold; margin-top: 10px; }
+input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+fieldset { border: 1px solid #b30000; margin-top: 15px; }
+legend { font-weight: bold; color: #b30000; }
+button { background-color: #b30000; color: white; border: none; padding: 10px 15px; margin-top: 15px; }
+input[type="checkbox"], input[type="radio"] {
+  width: auto;
+  margin-right: 6px;
+}
+input[type="checkbox"] + label,
+input[type="radio"] + label {
+  display: inline-block;
+  font-weight: normal;
+  margin-top: 0;
+}
+input:checked + label {
+  color: rgb(164, 0, 0);
+  font-weight: bold;
+}
+.imp::after{
+            content: " *";
+            color: rgb(158, 0, 0);
+            font-weight: bold;
+        }
+.button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: #770000;
+      color: white;
+      cursor: pointer;
+    }
+    .button:hover {
+      background-color: #1d1281;
+    }
+    .button:active {
+      transform: scale(1.2);
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form action="#" method="post">
+
+<fieldset>
+<legend>Personal Details</legend>
+
+<label for="fname" class="imp">First Name</label>
+<input type="text" id="fname" name="fname" required minlength="2" maxlength="30"
+       autocomplete="given-name" pattern="[A-Za-z ]+"
+       title="Enter only letters and spaces (2-30 characters).">
+
+<label for="lname" class="imp">Last Name</label>
+<input type="text" id="lname" name="lname" required minlength="2" maxlength="30"
+       autocomplete="family-name" pattern="[A-Za-z ]+"
+       title="Enter only letters and spaces (2-30 characters).">
+
+<label for="email" class="imp">Email Address</label>
+<input type="email" id="email" name="email" required maxlength="100"
+       autocomplete="email" placeholder="example@student.chitkara.edu.in">
+
+<label for="phoneNumber" class="imp">Phone Number</label>
+<input type="tel" id="phoneNumber" name="phoneNumber" required
+       pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric"
+       autocomplete="tel" title="Enter a valid 10-digit Indian mobile number.">
+
+<label for="dob" class="imp">Date of Birth</label>
+<input type="date" id="dob" name="dob" required
+       min="1950-01-01" max="2010-12-31">
+
+<fieldset>
+<legend>Gender</legend>
+
+<input type="radio" id="male" name="gender" value="male" required>
+<label for="male">Male</label>
+
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+
+<input type="radio" id="other" name="gender" value="other">
+<label for="other">Other</label>
+
+</fieldset>
+
+<label for="nationality" class="imp">Nationality</label>
+<input type="text" id="nationality" name="nationality" required
+       minlength="3" maxlength="50" pattern="[A-Za-z .'-]+"
+       title="Enter a valid nationality.">
+
+</fieldset>
+
+<fieldset>
+<legend>Academic Details</legend>
+
+<label for="course" class="imp">Select Course</label>
+<select id="course" name="course" required>
+<option value="">Select a course</option>
+<option value="btech">B.Tech</option>
+<option value="mtech">M.Tech</option>
+<option value="mba">MBA</option>
+<option value="msc">M.Sc</option>
+</select>
+
+<label for="class10Percentage" class="imp">Class 10 Percentage</label>
+<input type="number" id="class10Percentage" name="class10Percentage"
+       min="0" max="100" step="0.01" required>
+
+<label for="class12Percentage" class="imp">Class 12 Percentage</label>
+<input type="number" id="class12Percentage" name="class12Percentage"
+       min="0" max="100" step="0.01" required>
+
+</fieldset>
+
+<fieldset>
+<legend>Address Details</legend>
+
+<label for="address" class="imp">Address</label>
+<textarea id="address" name="address" rows="4" required
+          minlength="10" maxlength="250"></textarea>
+
+<label for="city" class="imp">City</label>
+<input type="text" id="city" name="city" required minlength="2" maxlength="50"
+       pattern="[A-Za-z .'-]+" title="Enter a valid city name.">
+
+<label for="state" class="imp">State</label>
+<input type="text" id="state" name="state" required minlength="2" maxlength="50"
+       pattern="[A-Za-z .'-]+" title="Enter a valid state name.">
+
+<label for="country" class="imp">Country</label>
+<input type="text" id="country" name="country" required minlength="2" maxlength="50"
+       pattern="[A-Za-z .'-]+" title="Enter a valid country name.">
+
+<label for="pincode" class="imp">Pincode</label>
+<input type="text" id="pincode" name="pincode" required
+       pattern="[1-9][0-9]{5}" maxlength="6" inputmode="numeric"
+       title="Enter a valid 6-digit pincode.">
+
+</fieldset>
+
+<fieldset>
+<legend>Account Security</legend>
+
+<label for="password" class="imp">Password</label>
+<input type="password" id="password" name="password" required
+       minlength="8" maxlength="20"
+       pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,20}"
+       title="Use 8-20 characters with uppercase, lowercase, number and special character.">
+
+<label for="confirmPassword">Confirm Password</label>
+<input type="password" id="confirmPassword" name="confirmPassword" required
+       minlength="8" maxlength="20">
+
+<label for="captcha">Captcha</label>
+<input type="text" id="captcha" name="captcha" required
+       minlength="4" maxlength="8" pattern="[A-Za-z0-9]{4,8}"
+       title="Enter 4-8 letters or numbers.">
+
+<label for="securityQuestion">Security Question</label>
+<select id="securityQuestion" name="securityQuestion" required>
+<option value="">Select a question</option>
+<option value="pet">What is your pet's name?</option>
+<option value="school">What is the name of your first school?</option>
+<option value="city">In which city were you born?</option>
+</select>
+
+<label for="securityAnswer">Security Answer</label>
+<input type="text" id="securityAnswer" name="securityAnswer" required
+       minlength="2" maxlength="50">
+
+</fieldset>
+
+<fieldset>
+<legend>Upload Documents</legend>
+
+<label for="profilePicture">Profile Picture</label>
+<input type="file" id="profilePicture" name="profilePicture" accept="image/*" required>
+
+<label for="resume">Resume</label>
+<input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+
+<label for="transcript">Transcript</label>
+<input type="file" id="transcript" name="transcript" accept=".pdf,.doc,.docx" required>
+
+<label for="recommendationLetter">Recommendation Letter</label>
+<input type="file" id="recommendationLetter" name="recommendationLetter" accept=".pdf,.doc,.docx">
+
+<label for="statementOfPurpose">Statement of Purpose</label>
+<input type="file" id="statementOfPurpose" name="statementOfPurpose" accept=".pdf,.doc,.docx">
+
+<label for="portfolio">Portfolio</label>
+<input type="file" id="portfolio" name="portfolio" accept=".pdf,.doc,.docx">
+
+<label for="additionalDocuments">Additional Documents</label>
+<input type="file" id="additionalDocuments" name="additionalDocuments" accept=".pdf,.doc,.docx">
+
+</fieldset>
+
+<fieldset>
+<legend>Terms and Declaration</legend>
+
+<input type="checkbox" id="newsletter" name="newsletter">
+<label for="newsletter">Subscribe to newsletter</label>
+
+<input type="checkbox" id="agree" name="agree" required>
+<label for="agree">I agree to the terms and conditions</label>
+
+ <section>
+    <p>select what you know already.</p>
+    <div>
+      <input type="checkbox" id="html">
+      <label for="html">I know HTML</label>
+    </div>
+    <div>
+      <input type="checkbox" id="css">
+      <label for="css">I know CSS</label>
+    </div>
+    <div>
+      <input type="checkbox" id="c">
+      <label for="c">I know C language</label>
+    </div>
+    <div>
+      <input type="checkbox" id="python">
+      <label for="python">I know Python</label>
+    </div>
+  </section>
+
+<label for="terms">Terms and Conditions</label>
+<textarea id="terms" name="terms" rows="4" readonly>
+I agree to the terms and conditions of the college admission process.
+</textarea>
+
+<label for="declaration">Declaration</label>
+<textarea id="declaration" name="declaration" rows="4" readonly>
+I hereby declare that the information provided in this application is true and accurate to the best of my knowledge.
+</textarea>
+
+</fieldset>
+
+<button type="submit" class="button">Submit</button>
+<button type="reset" class="button">Reset</button>
+
+</form>
+
+</body>
+</html>
