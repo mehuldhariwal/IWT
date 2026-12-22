@@ -1,0 +1,33 @@
+/* External CSS */
+
+body {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+h2 {
+    border-bottom: 2px solid #CE1815;
+    padding-bottom: 5px;
+}
+
+ul {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.external-demo {
+    color: #ffffff;
+    background-color: #CE1815;
+    border-left: 5px solid #14120E;
+    padding: 12px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+footer {
+    background-color: #14120E;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-top: 4px solid #CE1815;
+}
