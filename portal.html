@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal | Chitkara University</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; background-color: #fff5f5; color: #222; }
+header { background-color: #b30000; color: white; padding: 20px; text-align: center; }
+main { padding: 20px; max-width: 1000px; margin: auto; }
+section { background-color: white; border: 1px solid #b30000; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+h2 { color: #b30000; margin-top: 0; }
+button { background-color: #b30000; color: white; border: none; padding: 10px 18px; border-radius: 5px; cursor: pointer; }
+button:hover, button:focus { background-color: #8b0000; }
+input, select, textarea { width: 100%; padding: 8px; margin: 5px 0 15px; box-sizing: border-box; border: 1px solid #999; border-radius: 4px; }
+label { font-weight: bold; display: block; }
+.message { padding: 12px; border-radius: 5px; margin-bottom: 15px; }
+.success { background-color: #e6f7e6; color: #207a20; border: 1px solid #207a20; }
+.error { background-color: #ffe6e6; color: #a30000; border: 1px solid #a30000; }
+.info { background-color: #e6f0ff; color: #003366; border: 1px solid #003366; }
+.cards { display: flex; flex-wrap: wrap; gap: 15px; }
+.card { flex: 1 1 250px; background-color: #fff; border: 1px solid #b30000; border-radius: 8px; padding: 15px; }
+footer { background-color: #b30000; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Chitkara University Student Portal</h1>
+<p>Your courses, attendance, results and notices in one place</p>
+</header>
+
+<main>
+
+<section id="dashboard">
+<h2>Welcome, Student</h2>
+<p class="message info">You have 2 pending assignments and 1 upcoming class today.</p>
+
+<div class="cards">
+<div class="card">
+<h3>Attendance</h3>
+<p>Overall attendance: <strong>86%</strong></p>
+</div>
+
+<div class="card">
+<h3>Pending Assignments</h3>
+<p>You have <strong>2 assignments</strong> due this week.</p>
+<button type="button">Open Assignments</button>
+</div>
+
+<div class="card">
+<h3>Next Class</h3>
+<p>Web Technology at <strong>2:00 PM</strong></p>
+<button type="button">Join Class</button>
+</div>
+</div>
+</section>
+
+<section id="courses">
+<h2>My Courses</h2>
+
+<article class="card">
+<h3>Web Technology</h3>
+<p>Learn HTML, CSS, JavaScript and responsive website design.</p>
+<p>Faculty: Dr. Harish Kumar</p>
+<button type="button">Open Course</button>
+</article>
+
+<article class="card">
+<h3>C Programming</h3>
+<p>Learn C basics, control structures, functions and pointers.</p>
+<p>Faculty: Mr. Rajesh Mandal</p>
+<button type="button">Open Course</button>
+</article>
+
+<article class="card">
+<h3>Fundamentals of Computer Science</h3>
+<p>Learn the basics of computer science, algorithms and data structures.</p>
+<p>Faculty: Dr. Kuljeet Singh</p>
+<button type="button">Open Course</button>
+</article>
+</section>
+
+<section id="attendance">
+<h2>Attendance</h2>
+<p class="message success">Your attendance is above the required limit.</p>
+
+<table border="1" cellpadding="8" cellspacing="0" width="100%">
+<caption>Subject-wise attendance</caption>
+<tr>
+<th scope="col">Subject</th>
+<th scope="col">Classes Attended</th>
+<th scope="col">Total Classes</th>
+<th scope="col">Attendance</th>
+</tr>
+<tr>
+<td>Web Technology</td>
+<td>25</td>
+<td>30</td>
+<td>83%</td>
+</tr>
+<tr>
+<td>C Programming</td>
+<td>27</td>
+<td>30</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>Fundamentals of Computer Science</td>
+<td>28</td>
+<td>30</td>
+<td>93%</td>
+</tr>
+</table>
+</section>
+
+<section id="results">
+<h2>Results</h2>
+<p class="message info">Mid-semester examination results have been published.</p>
+
+<table border="1" cellpadding="8" cellspacing="0" width="100%">
+<caption>Mid-semester marks</caption>
+<tr>
+<th scope="col">Subject</th>
+<th scope="col">Marks Obtained</th>
+<th scope="col">Total Marks</th>
+<th scope="col">Grade</th>
+</tr>
+<tr>
+<td>Web Technology</td>
+<td>42</td>
+<td>50</td>
+<td>A</td>
+</tr>
+<tr>
+<td>C Programming</td>
+<td>45</td>
+<td>50</td>
+<td>A+</td>
+</tr>
+<tr>
+<td>Fundamentals of Computer Science</td>
+<td>38</td>
+<td>50</td>
+<td>B+</td>
+</tr>
+</table>
+</section>
+
+<section id="notices">
+<h2>Notices</h2>
+
+<article class="card">
+<h3>Assignment Submission</h3>
+<p>The Web Technology assignment must be submitted before Friday, 5:00 PM.</p>
+</article>
+
+<article class="card">
+<h3>Guest Lecture</h3>
+<p>A guest lecture on Artificial Intelligence will be conducted next Monday.</p>
+</article>
+
+<article class="card">
+<h3>Examination Schedule</h3>
+<p>The end-semester examination schedule will be released soon.</p>
+</article>
+</section>
+
+<section id="support">
+<h2>Student Support</h2>
+<p class="message error">Please fill all required fields before submitting the form.</p>
+
+<form action="#" method="post">
+<label for="studentName">Full Name</label>
+<input type="text" id="studentName" name="studentName" required minlength="3" maxlength="50">
+
+<label for="studentEmail">Email Address</label>
+<input type="email" id="studentEmail" name="studentEmail" required>
+
+<label for="issueType">Select Issue</label>
+<select id="issueType" name="issueType" required>
+<option value="">Select an issue</option>
+<option value="login">Login Problem</option>
+<option value="course">Course Access</option>
+<option value="result">Result Issue</option>
+<option value="fee">Fee Payment</option>
+<option value="other">Other</option>
+</select>
+
+<label for="message">Describe Your Issue</label>
+<textarea id="message" name="message" rows="5" required minlength="10" maxlength="300"></textarea>
+
+<button type="submit">Submit Request</button>
+<button type="reset">Clear Form</button>
+</form>
+</section>
+
+</main>
+
+<footer>
+<p>&copy; 2026 Chitkara University Student Portal</p>
+</footer>
+
+</body>
+</html>
