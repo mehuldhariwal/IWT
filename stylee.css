@@ -1,0 +1,113 @@
+/* ============================================
+   ELEMENT SELECTORS
+   body sets font and colors; children INHERIT them
+   ============================================ */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a2744;   /* entire background midnight blue */
+    color: #ffc0cb;              /* baby pink text */
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {                          /* group selector (combined) */
+    font-family: "Comic Sans MS", "Segoe Print", "Bradley Hand", sans-serif;
+    color: #ffc0cb;
+}
+
+p { line-height: 1.6; }           /* font inherited from body */
+
+ul { list-style: square; }
+li { margin-bottom: 5px; }
+strong { color: white; }          /* beats inherited pink - specificity in action */
+
+/* ============================================
+   CLASS SELECTORS (reusable)
+   ============================================ */
+.card {
+    background-color: #22335c;
+    border: 2px solid #ffc0cb;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* ============================================
+   ID SELECTORS (unique - highest specificity)
+   #profile-header h1 (ID + element) beats plain h1,
+   which is why this heading is WHITE not pink
+   ============================================ */
+#profile-header {
+    text-align: center;
+    padding: 20px;
+}
+
+#profile-header h1 {
+    font-size: 40px;
+    color: white;
+    margin: 0;
+}
+
+/* ============================================
+   ATTRIBUTE SELECTORS
+   ============================================ */
+/* photo gets a pink border just because it has an alt attribute */
+img[alt] { border: 4px solid #ffc0cb; }
+
+/* input styled by its type attribute */
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #ffc0cb;
+    background-color: #22335c;
+    color: white;
+}
+
+/* links opening in a new tab turn pink */
+a[target="_blank"] { color: #ffc0cb; }
+
+/* ============================================
+   COMBINED SELECTORS
+   ============================================ */
+.profile-top { display: flex; gap: 15px; }
+
+.photo-box {
+    flex: 1;
+    background-color: #22335c;
+    border: 2px solid #ffc0cb;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.details-box {
+    flex: 1;
+    background-color: #22335c;
+    border: 2px solid #ffc0cb;
+    padding: 15px;
+}
+
+.parents { display: flex; gap: 15px; }
+
+.parents .card { flex: 1; }        /* descendant selector */
+
+div.card h2 {                      /* element + class descendant */
+    border-bottom: 2px solid #ffc0cb;
+}
+
+ul.details > li { color: #ffc0cb; } /* child selector */
+
+/* ============================================
+   INHERITANCE
+   font-family and color are inherited by children;
+   border, padding and margin are NOT inherited
+   ============================================ */
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #ffc0cb;
+}
