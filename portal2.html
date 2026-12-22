@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accessible College Student Portal | Chitkara University</title>
+
+    <meta name="description" content="Chitkara University student portal for courses, announcements, student services and feedback.">
+    <meta name="author" content="Chitkara University">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff5f5;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header, footer {
+            background-color: #b30000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #8b0000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            padding: 8px;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible, button:focus-visible,
+        input:focus-visible, select:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #ffbf47;
+            outline-offset: 3px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 2px solid #b30000;
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            color: #b30000;
+        }
+
+        header h1, footer p {
+            color: white;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border: 1px solid #777;
+            border-radius: 4px;
+            font: inherit;
+        }
+
+        button {
+            background: #b30000;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        button:hover {
+            background: #8b0000;
+        }
+
+        .message {
+            color: #176b38;
+            font-weight: bold;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: white;
+            color: #b30000;
+            padding: 10px;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+            z-index: 10;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Your gateway to academics and campus life</p>
+
+        <figure>
+            <img
+                src="https://placehold.co/900x250/b30000/ffffff?text=Chitkara+Student+Portal"
+                alt="Banner introducing the Chitkara University student portal">
+            <figcaption>Access college information and student services.</figcaption>
+        </figure>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#courses">Courses</a>
+        <a href="#services">Student Services</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+        <section id="home" aria-labelledby="home-heading">
+            <h2 id="home-heading">Welcome, Student!</h2>
+
+            <p>
+                Access academic information, course details and
+                student support services from one convenient place.
+            </p>
+
+            <button type="button" id="welcomeButton">
+                Get Started
+            </button>
+
+            <p id="welcomeMessage" class="message" role="status"></p>
+        </section>
+
+        <section id="announcements" aria-labelledby="announcement-heading">
+            <h2 id="announcement-heading">Latest Announcements</h2>
+
+            <ul>
+                <li>Check your examination timetable regularly.</li>
+                <li>Submit assignments before the deadline.</li>
+                <li>Look for updates about upcoming college events.</li>
+            </ul>
+        </section>
+
+        <section id="courses" aria-labelledby="courses-heading">
+            <h2 id="courses-heading">Available Courses</h2>
+
+            <article>
+                <img
+                    src="https://placehold.co/600x200/b30000/ffffff?text=Programming+in+C"
+                    alt="Students learning programming concepts on a computer"
+                    width="600" height="200">
+
+                <h3>Programming in C</h3>
+                <p>Learn programming fundamentals and logic building.</p>
+            </article>
+
+            <article>
+                <img
+                    src="https://placehold.co/600x200/8b0000/ffffff?text=Web+Technologies"
+                    alt="Computer screen showing website code and a web page design"
+                    width="600" height="200">
+
+                <h3>Web Technologies</h3>
+                <p>Learn how to create websites using HTML and CSS.</p>
+            </article>
+
+            <article>
+                <img
+                    src="https://placehold.co/600x200/b30000/ffffff?text=Fundamentals+of+Computer+Science"
+                    alt="Computer science concepts displayed on a computer screen"
+                    width="600" height="200">
+
+                <h3>Fundamentals of Computer Science</h3>
+                <p>Learn basic computer concepts, problem solving and programming fundamentals.</p>
+            </article>
+        </section>
+
+        <section id="services" aria-labelledby="services-heading">
+            <h2 id="services-heading">Student Services</h2>
+
+            <form id="serviceForm">
+
+                <label for="studentName">Full Name (required)</label>
+                <input type="text" id="studentName" name="studentName"
+                       autocomplete="name" minlength="3" maxlength="50"
+                       required aria-required="true" aria-describedby="nameHelp">
+                <small id="nameHelp">Enter at least 3 characters.</small>
+
+                <label for="studentEmail">Email Address (required)</label>
+                <input type="email" id="studentEmail" name="studentEmail"
+                       autocomplete="email" required aria-required="true">
+
+                <label for="service">Select a Service (required)</label>
+                <select id="service" name="service" required aria-required="true">
+                    <option value="">Choose a service</option>
+                    <option value="timetable">Examination Timetable</option>
+                    <option value="library">Library Support</option>
+                    <option value="fees">Fee Information</option>
+                    <option value="technical">Technical Support</option>
+                </select>
+
+                <label for="details">Describe Your Request (required)</label>
+                <textarea id="details" name="details" rows="4"
+                          minlength="5" maxlength="300" required
+                          aria-required="true" aria-describedby="detailsHelp"></textarea>
+                <small id="detailsHelp">
+                    Enter between 5 and 300 characters.
+                </small>
+
+                <fieldset>
+                    <legend>Preferred Contact Method</legend>
+
+                    <input type="radio" id="contactEmail" name="contactMethod" value="email" checked>
+                    <label for="contactEmail">Email</label>
+
+                    <input type="radio" id="contactPhone" name="contactMethod" value="phone">
+                    <label for="contactPhone">Phone</label>
+                </fieldset>
+
+                <button type="submit">Submit Request</button>
+                <button type="reset">Clear Form</button>
+
+                <p id="serviceMessage" role="status"
+                   aria-live="polite" class="message"></p>
+            </form>
+        </section>
+
+        <section id="feedback" aria-labelledby="feedback-heading">
+            <h2 id="feedback-heading">Student Feedback</h2>
+
+            <form id="feedbackForm">
+
+                <label for="rating">Rate Your Experience (required)</label>
+                <select id="rating" name="rating" required aria-required="true">
+                    <option value="">Choose a rating</option>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good</option>
+                    <option value="Average">Average</option>
+                    <option value="Needs Improvement">Needs Improvement</option>
+                </select>
+
+                <label for="comments">Your Comments (required)</label>
+                <textarea id="comments" name="comments" rows="4"
+                          maxlength="500" required aria-required="true"></textarea>
+
+                <button type="submit">Send Feedback</button>
+
+                <p id="feedbackMessage" role="status"
+                   aria-live="polite" class="message"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University Student Portal</p>
+        <p>Designed for an accessible and user-friendly experience.</p>
+    </footer>
+
+    <script>
+        document.getElementById("welcomeButton")
+            .addEventListener("click", function () {
+                document.getElementById("welcomeMessage").textContent =
+                    "Welcome! Explore the portal using the navigation menu.";
+            });
+
+        document.getElementById("serviceForm")
+            .addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                document.getElementById("serviceMessage").textContent =
+                    "Your request has been submitted successfully (demo).";
+
+                this.reset();
+            });
+
+        document.getElementById("feedbackForm")
+            .addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                document.getElementById("feedbackMessage").textContent =
+                    "Thank you! Your feedback has been received (demo).";
+
+                this.reset();
+            });
+    </script>
+
+</body>
+</html>
