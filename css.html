@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #14120E;
+        }
+
+        h1 {
+            color: #CE1815;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        h2 {
+            color: #14120E;
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            color: #CE1815;
+            font-weight: bold;
+        }
+
+        #welcome {
+            background-color: #fde8e8;
+            border-left: 4px solid #CE1815;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        nav {
+            background-color: #14120E;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff4d4d;
+            text-decoration: underline;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Chitkara University</h1>
+        <p style="text-align: center; color: #555555; font-size: 20px; font-style: italic;">
+            Explore Your Potential — Learn, Innovate and Achieve!
+        </p>
+        <img src="chitkara.png" alt="Chitkara University Logo" style="display: block; margin: 0 auto 15px auto; width: 150px;">
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p id="welcome">
+            Chitkara University provides quality education and encourages
+            students to develop technical and professional skills.
+        </p>
+
+        <p>
+            This webpage demonstrates
+            <span class="highlight">CSS selectors, colors, typography
+            and text styling.</span>
+        </p>
+
+        <p class="external-demo">
+            Chitkara University — Everlasting Success of Each Student!
+        </p>
+    </section>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+
+        <ul>
+            <li>Computer Science and Engineering</li>
+            <li>Artificial Intelligence</li>
+            <li>Data Science</li>
+            <li>Cybersecurity</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Information</h2>
+
+        <p>Email: admissions@chitkara.edu.in</p>
+        <p>Phone: +91 180 000 0000</p>
+
+        <p style="font-weight: bold; color: #CE1815;">
+            Admissions Open!
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
